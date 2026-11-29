@@ -32,7 +32,7 @@ hide_table_of_contents: true
 
 </Row>
 
-:::note Exercices
+:::note Exercices tiroir de navigation
 
 ### Exercice TiroirA
 
@@ -49,3 +49,53 @@ Copiez le projet **TiroirA** dans un projet **TiroirB**.
 Faites en sorte que le tiroir s'ouvre et se ferme en appuyant sur le hamburger du *TopBar*.
 
 :::
+
+:::note Exercice Trace Lambda - Séance 1
+Développe la trace d'exécution de ce programme **À LA MAIN**. Lorsque tu as terminé, vérifie ta démarche avec le debugger dans IntelliJ. Si tu ne comprends pas quelque-chose, demande à ton prof. 
+
+```kotlin
+fun faireDeuxFois(action: () -> Unit) {
+    action()
+    action()
+}
+
+fun main() {
+    var total = 1
+    faireDeuxFois() {
+        total = total * 3
+    }
+    println(total)
+}
+```
+
+:::
+
+:::note Exercice Trace Lambda - Séance 2
+
+Développe la trace d'exécution de ce programme **À LA MAIN**. Lorsque tu as terminé, vérifie ta démarche avec le debugger dans IntelliJ. Si tu ne comprends pas quelque-chose, demande à ton prof. 
+
+
+```kotlin
+fun appliquer(nombres: List<Int>, operation: (Int) -> Int): Int {
+    var total = 0
+    for (n in nombres) {
+        val r = operation(n)
+        println("n = $n -> r = $r")
+        total += r
+    }
+    return total
+}
+
+fun main() {
+    val resultat = appliquer(listOf(3, 8, 5, 2)) { x ->
+        if (x % 2 == 0)
+            x / 2
+        else 
+            x * 3
+    }
+    println("Résultat : $resultat")
+}
+```
+
+:::
+
