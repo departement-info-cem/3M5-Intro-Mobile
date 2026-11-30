@@ -175,7 +175,7 @@ fun Ajout(
         drawerContent = {
             MonSuperTiroir(
                 controleurNavigation = controlerNav,
-                routeActuelle = "accueil",
+                routeActuelle = "ajout",
                 fermerTiroir = { coroutineScope.launch { drawerState.close() } }
             )
         }
