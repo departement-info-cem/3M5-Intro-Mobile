@@ -31,19 +31,17 @@ Un LLM (*Large Language Model* ou grand modèle de langage) est un type de modè
 
 C'est ce qui vous permet, dans Copilot, de choisir un modèle (GPT, Claude, Gemini) au sein d'une même application.
 
-<figure>
-<img src="https://github.com/departement-info-cem/3M5-Intro-Mobile/tree/main/web/static/img/schema1_modeles_llm.png" alt="Boîtes imbriquées : l'IA, l'apprentissage automatique, l'IA générative et les LLM" />
-<figcaption><b>Figure 1</b>
-<i>L'IA, l'apprentissage automatique, l'IA générative et les LLM</i>
-<small>Note. Figure originale créée par l'auteur avec l'aide de l'IA.</small></figcaption>
-</figure>
+![Boîtes imbriquées : l'IA, l'apprentissage automatique, l'IA générative et les LLM](/img/schema1_modeles_llm.png)
 
-<figure>
-<img src="https://github.com/departement-info-cem/3M5-Intro-Mobile/tree/main/web/static/img/schema2_prediction.png" alt="Boucle de prédiction d'un LLM, un token à la fois" />
-<figcaption><b>Figure 2</b>
-<i>La boucle de prédiction d'un LLM, un token à la fois</i>
-<small>Note. Figure originale créée par l'auteur avec l'aide de l'IA. Les pourcentages sont fictifs.</small></figcaption>
-</figure>
+**Figure 1**  
+*L'IA, l'apprentissage automatique, l'IA générative et les LLM*  
+<small>Note. Figure originale créée par l'auteur avec l'aide de l'IA.</small>
+
+![Boucle de prédiction d'un LLM, un token à la fois](/img/schema2_prediction.png)
+
+**Figure 2**  
+*La boucle de prédiction d'un LLM, un token à la fois*  
+<small>Note. Figure originale créée par l'auteur avec l'aide de l'IA. Les pourcentages sont fictifs.</small>
 
 ### **Qu'est-ce qu'un token?**
 
@@ -57,14 +55,11 @@ C'est ce qui vous permet, dans Copilot, de choisir un modèle (GPT, Claude, Gemi
 
 Lors de l'entraînement, le modèle passe à travers une quantité massive de données et ajuste progressivement ses paramètres internes (poids et biais) pour réduire ses erreurs et améliorer la précision de ses prédictions (Vial, 2026, p. 27).
 
-<figure>
-<img src="https://github.com/departement-info-cem/3M5-Intro-Mobile/tree/main/web/static/img/schema3_entrainement.png" alt="Entraînement d'un modèle : données, prédiction, erreur, ajustement des poids et biais" />
-<figcaption><b>Figure 3</b>
-<i>L'entraînement d'un modèle</i>
-<small>Note. Figure adaptée de <i>What is machine learning (ML)?</i>, par dida, 2026 (
-https://dida.do/what-is-machine-learning-ml
-). Réalisée avec l'aide de l'IA.</small></figcaption>
-</figure>
+![Entraînement d'un modèle : données, prédiction, erreur, ajustement des poids et biais](/img/schema3_entrainement.png)
+
+**Figure 3**  
+*L'entraînement d'un modèle*  
+<small>Note. Figure adaptée de *What is machine learning (ML)?*, par dida, 2026 (https://dida.do/what-is-machine-learning-ml). Réalisée avec l'aide de l'IA.</small>
 
 ### **Comment fonctionne un agent?**
 
@@ -80,22 +75,20 @@ Son fonctionnement suit une boucle :
 
 **Le LLM seul est le cerveau. L'agent, c'est le LLM auquel on ajoute un environnement dans lequel agir. (Agent = LLM + environnement)**
 
-<figure>
-<img src="https://github.com/departement-info-cem/3M5-Intro-Mobile/tree/main/web/static/img/schema4_agent.png" alt="Fonctionnement d'un agent : humain, appel du LLM, action, environnement, rétroaction, arrêt" />
-<figcaption><b>Figure 4</b>
-<i>Le fonctionnement d'un agent</i>
-<small>Note. Figure traduite et adaptée de <i>Building effective agents</i>, par E. Schluntz et B. Zhang, 2024, Anthropic (https://www.anthropic.com/engineering/building-effective-agents). Réalisée avec l'aide de l'IA.</small></figcaption>
-</figure>
+![Fonctionnement d'un agent : humain, appel du LLM, action, environnement, rétroaction, arrêt](/img/schema4_agent.png)
+
+**Figure 4**  
+*Le fonctionnement d'un agent*  
+<small>Note. Figure traduite et adaptée de *Building effective agents*, par E. Schluntz et B. Zhang, 2024, Anthropic (https://www.anthropic.com/engineering/building-effective-agents). Réalisée avec l'aide de l'IA.</small>
 
 
 ### **Version gratuite ou abonnement payant**
 
-<figure>
-<img src="https://github.com/departement-info-cem/3M5-Intro-Mobile/tree/main/web/static/img/schema5_gratuit_payant.png" alt="Comparaison entre une version gratuite et un abonnement payant" />
-<figcaption><b>Figure 5</b>
-<i>Comparaison entre une version gratuite et un abonnement payant</i>
-<small>Note. Figure originale créée par l'auteur avec l'aide de l'IA.</small></figcaption>
-</figure>
+![Comparaison entre une version gratuite et un abonnement payant](/img/schema5_gratuit_payant.png)
+
+**Figure 5**  
+*Comparaison entre une version gratuite et un abonnement payant*  
+<small>Note. Figure originale créée par l'auteur avec l'aide de l'IA.</small>
 
 
 ## **Références**
