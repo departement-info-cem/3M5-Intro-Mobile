@@ -87,7 +87,7 @@ fun appliquer(nombres: List<Int>, operation: (Int) -> Int): Int {
 }
 
 fun main() {
-    val resultat = appliquer(listOf(3, 8, 5, 2)) { x ->
+    val resultat = appliquer(listOf(3, 8)) { x ->
         if (x % 2 == 0)
             x / 2
         else 
