@@ -1,6 +1,6 @@
 ---
 title: Les concepts à la base de l'IAG
-hide_table_of_contents: true
+hide_table_of_contents: false
 ---
 
 
